@@ -8,8 +8,8 @@ from sklearn.metrics import precision_score, recall_score
 project_folder = Path(__file__).resolve().parent.parent
 
 # Load the trained model and feature names
-model = joblib.load(project_folder / "ml_models" / "fraud_model.joblib")
-feature_names = joblib.load(project_folder / "ml_models" / "feature_names.joblib")
+model = joblib.load("fraud_model.joblib")
+feature_names = joblib.load("feature_names.joblib")
 
 # App title
 st.title("Credit Card Fraud Detection")
