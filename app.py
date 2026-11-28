@@ -5,7 +5,6 @@ from pathlib import Path
 from sklearn.metrics import precision_score, recall_score 
 
 project_folder = Path(__file__).resolve().parent.parent
-
 model = joblib.load("fraud_model.joblib")
 feature_names = joblib.load("feature_names.joblib")
 
