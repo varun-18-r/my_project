@@ -1,4 +1,4 @@
-import pandas as p
+import pandas as pd
 import joblib
 from pathlib import Path
 from sklearn.model_selection import train_test_split
